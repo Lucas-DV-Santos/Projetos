@@ -1,0 +1,5 @@
+pip instal db-sqlite3
+
+pip install argon2-cffi
+
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"

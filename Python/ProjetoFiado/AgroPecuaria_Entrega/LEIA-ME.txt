@@ -1,0 +1,39 @@
+AGROPECUARIA - PACOTE PARA GERAR O EXECUTAVEL
+
+CONTEUDO
+- main.py: aplicacao Flet.
+- Login.py: verificacao de usuario e senha.
+- database.py: localizacao e inicializacao do banco de dados.
+- AgroPecuaria.db: banco atual, preservado com os dados existentes.
+- pyproject.toml: dependencias e configuracao do projeto.
+- gerar_executavel.bat: script para gerar o .exe no Windows.
+
+COMO GERAR O EXECUTAVEL
+1. Copie esta pasta para um computador Windows.
+2. Tenha o uv instalado nesse computador.
+3. Abra esta pasta e execute gerar_executavel.bat.
+4. Ao terminar, o arquivo sera criado em dist\AgroPecuaria.exe.
+5. Teste o executavel nesse computador antes de entrega-lo.
+
+O computador que apenas executara AgroPecuaria.exe nao precisa ter Python,
+Flet ou VS Code instalados.
+
+ONDE FICAM OS DADOS
+Na primeira execucao, o banco AgroPecuaria.db que acompanha o programa sera
+copiado para:
+%LOCALAPPDATA%\AgroPecuaria\AgroPecuaria.db
+
+Depois disso, o programa usa sempre essa copia permanente. Atualizar ou
+substituir o executavel nao apaga os clientes, compras e pagamentos ja
+registrados. O banco inicial nao sera copiado por cima de um banco existente.
+
+ATENCAO AOS DADOS
+O arquivo AgroPecuaria.db incluido neste pacote contem os registros que ja
+estavam no projeto enviado. Verifique se sao dados de teste ou dados reais e
+se existe autorizacao para entrega-los a terceiros. Faca uma copia de seguranca
+antes de qualquer implantacao.
+
+OBSERVACAO
+Este pacote prepara o projeto e automatiza a geracao do executavel. O .exe
+precisa ser gerado em um ambiente Windows; este arquivo ZIP nao contem um
+executavel Windows ja compilado.

@@ -1,5 +1,5 @@
 import flet as ft
-from custom_checkbox import Checkbox
+from Python.Projetos_Python.Flet.Aula6.custom_checkbox import Checkbox
 
 def main(page: ft.Page):
     page.theme_mode = ft.ThemeMode.DARK
